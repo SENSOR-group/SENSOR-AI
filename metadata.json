@@ -1,0 +1,6 @@
+{
+  "name": "SENSOR AI",
+  "description": "Intelligence. Security. Control. An offline-first personal AI assistant and defensive cybersecurity companion with native Android Kotlin/Jetpack Compose source export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
